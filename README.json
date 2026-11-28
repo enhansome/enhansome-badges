@@ -59,10 +59,10 @@
                     "language": "JavaScript",
                     "license": "MIT",
                     "last_commit": "2026-11-08T01:35:24Z",
-                    "open_issues": 292,
+                    "open_issues": 293,
                     "owner": "svg",
                     "repo": "svgo",
-                    "stars": 22845,
+                    "stars": 22844,
                     "topics": [
                       "cli",
                       "hacktoberfest",
@@ -164,7 +164,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:08:42.970Z",
+    "last_updated": "2026-11-28T17:45:08.112Z",
     "original_repository_info": {
       "archived": false,
       "description": ":pencil: Markdown code for lots of small badges :ribbon: :pushpin: (shields.io, forthebadge.com etc) :sunglasses:. Contributions are welcome! Please add yours!",
@@ -176,7 +176,7 @@
       "open_issues": 2,
       "owner": "Naereen",
       "repo": "badges",
-      "stars": 4662,
+      "stars": 4663,
       "topics": [
         "awesome",
         "badges",
