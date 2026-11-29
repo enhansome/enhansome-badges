@@ -62,7 +62,7 @@
                     "open_issues": 293,
                     "owner": "svg",
                     "repo": "svgo",
-                    "stars": 22844,
+                    "stars": 22846,
                     "topics": [
                       "cli",
                       "hacktoberfest",
@@ -92,8 +92,8 @@
             "id": 60044366,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T11:00:32Z",
-            "open_issues": 224,
+            "last_commit": "2026-11-29T07:08:39Z",
+            "open_issues": 225,
             "owner": "vscode-icons",
             "repo": "vscode-icons",
             "stars": 5195,
@@ -129,7 +129,7 @@
             "open_issues": 9,
             "owner": "ellerbrock",
             "repo": "open-source-badges",
-            "stars": 555,
+            "stars": 554,
             "topics": [
               "badge",
               "badges",
@@ -164,7 +164,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:45:08.112Z",
+    "last_updated": "2026-11-29T18:12:02.977Z",
     "original_repository_info": {
       "archived": false,
       "description": ":pencil: Markdown code for lots of small badges :ribbon: :pushpin: (shields.io, forthebadge.com etc) :sunglasses:. Contributions are welcome! Please add yours!",
