@@ -15,10 +15,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-17T11:49:07Z",
-            "open_issues": 70,
+            "open_issues": 72,
             "owner": "BlitzKraft",
             "repo": "saythanks.io",
-            "stars": 1317,
+            "stars": 1328,
             "topics": [
               "inbox",
               "opensource",
@@ -58,11 +58,11 @@
                     "id": 5508088,
                     "language": "JavaScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-08T01:35:24Z",
-                    "open_issues": 294,
+                    "last_commit": "2026-12-06T18:01:25Z",
+                    "open_issues": 330,
                     "owner": "svg",
                     "repo": "svgo",
-                    "stars": 22853,
+                    "stars": 22899,
                     "topics": [
                       "cli",
                       "hacktoberfest",
@@ -92,11 +92,11 @@
             "id": 60044366,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T12:52:29Z",
-            "open_issues": 195,
+            "last_commit": "2026-12-31T16:34:43Z",
+            "open_issues": 145,
             "owner": "vscode-icons",
             "repo": "vscode-icons",
-            "stars": 5197,
+            "stars": 5203,
             "topics": [
               "icon-theme",
               "icons-provider",
@@ -129,7 +129,7 @@
             "open_issues": 9,
             "owner": "ellerbrock",
             "repo": "open-source-badges",
-            "stars": 555,
+            "stars": 554,
             "topics": [
               "badge",
               "badges",
@@ -164,7 +164,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T07:11:47.862Z",
+    "last_updated": "2027-01-01T17:41:50.708Z",
     "original_repository_info": {
       "archived": false,
       "description": ":pencil: Markdown code for lots of small badges :ribbon: :pushpin: (shields.io, forthebadge.com etc) :sunglasses:. Contributions are welcome! Please add yours!",
@@ -172,11 +172,11 @@
       "id": 70745419,
       "language": "Makefile",
       "license": "MIT",
-      "last_commit": "2026-11-11T11:29:46Z",
-      "open_issues": 2,
+      "last_commit": "2026-12-13T19:21:02Z",
+      "open_issues": 3,
       "owner": "Naereen",
       "repo": "badges",
-      "stars": 4664,
+      "stars": 4670,
       "topics": [
         "awesome",
         "badges",
@@ -191,7 +191,7 @@
         "restructuredtext"
       ]
     },
-    "original_repository_sha": "4a90b26cb9397538989a7193bac2d292fff4ba34",
+    "original_repository_sha": "2673bff550611a65f15e9381719672894e279fae",
     "enhanced_repository": "enhansome/enhansome-badges",
     "enhanced_repository_description": null,
     "title": "Awesome List of Badges, in Markdown with stars"
